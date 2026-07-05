@@ -1,0 +1,4 @@
+https://hub.vznkul.be/services/interhub/InterHubService [502]
+https://hub.vznkul.be/services/intrahub/IntraHubService [404]
+https://hubacc.vznkul.be/services/acceptance/interhub/InterHubService [404]
+https://hubacc.vznkul.be/services/acceptance/intrahub/IntraHubService [403]
